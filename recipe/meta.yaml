@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppdist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aefd99dd207b9b545cf6070078bb9dd7f4ba51049063f3324e9849c7131b09ae
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
